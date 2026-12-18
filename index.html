@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#ffffff" />
   <title>Hezhe Qiao's Homepage</title>
-  <link rel="stylesheet" href="academic.css?v=65b58c7" />
+  <link rel="stylesheet" href="academic.css?v=map-light-3" />
 </head>
 <body>
   <header>
@@ -89,15 +89,23 @@
       <div class="divider line"></div>
 
       <h3>Research Overview</h3>
-      <figure class="research-map" aria-label="Research overview: Trustworthy ML framework">
-        <div class="research-map-scroll">
-          <img
-            src="image/map4.png"
-            alt=""
-            loading="lazy"
-            decoding="async"
-          />
-        </div>
+      <figure class="research-map">
+        <!-- Recolor only the displayed diagram. Preserve the original PNG for zooming. -->
+        <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+          <defs>
+            <filter id="map-light" color-interpolation-filters="sRGB">
+              <feColorMatrix type="matrix" values="
+                -.11 -.91 -.14 0 1.30
+                -.16 -.72 -.27 0 1.30
+                -.44 -.26 -.43 0 1.30
+                 0    0    0   1 0" />
+            </filter>
+          </defs>
+        </svg>
+        <a href="image/map4.png" target="_blank" rel="noopener" title="Open full-size original">
+          <img src="image/map4.png" style="filter:url(#map-light)" width="1724" height="912" decoding="async"
+               alt="Research achievements in behavioral deviation, anomaly detection across graphs and time series, multi-agent failure diagnosis and rare events. Open the full-size diagram." />
+        </a>
       </figure>
 
       <div class="divider line"></div>
