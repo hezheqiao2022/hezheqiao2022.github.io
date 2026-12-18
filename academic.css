@@ -62,6 +62,11 @@ h3:first-child { margin-top: 0 }
 h4 { font-weight: normal; margin: 12px 0 }
 .content ul { list-style: square; padding-left: 22px }
 .content li { margin-bottom: 7px }
+.news-archive { border-top: 1px solid #e5dfd4 }
+.news-archive summary { cursor: pointer; padding: 10px 0; color: var(--link); font-weight: bold }
+.news-archive summary span { font-weight: normal; color: #665f55 }
+.news-archive summary:hover { text-decoration: underline }
+.news-archive ul { margin-top: 4px }
 .highlight { color: #a12d28; font-weight: bold }
 .research-map {
   margin: 0;
